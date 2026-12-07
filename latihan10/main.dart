@@ -4,9 +4,9 @@ void main() {
   runApp(const FutsalApp());
 }
 
-// ====================
-// TOKEN SISTEM DESAIN
-// ====================
+// ======================================================
+// TOKEN SISTEM DESAIN - DIPERTAHANKAN DARI LATIHAN 9
+// ======================================================
 
 class AppTokens {
   static const primer = Color(0xFF1D4ED8);
@@ -220,6 +220,8 @@ class ChipSlot extends StatelessWidget {
   Widget build(BuildContext context) {
     final penuh = slot.status == SlotStatus.penuh;
 
+    // Slot tersedia berwarna hijau, slot penuh berwarna pink.
+    // Slot yang dipilih tetap memakai warna informasi agar terlihat berbeda.
     final latar = penuh
         ? AppTokens.galatLatar
         : dipilih
@@ -230,7 +232,13 @@ class ChipSlot extends StatelessWidget {
         ? 'Penuh'
         : dipilih
         ? 'Dipilih'
-        : 'Kosong';
+        : 'Tersedia';
+
+    final warnaTulisan = penuh
+        ? AppTokens.galat
+        : dipilih
+        ? AppTokens.primerGelap
+        : AppTokens.sukses;
 
     return Semantics(
       button: true,
@@ -263,9 +271,7 @@ class ChipSlot extends StatelessWidget {
               ),
               Text(
                 dipilih ? '✓ $tulisan' : tulisan,
-                style: TextStyle(
-                  color: penuh ? AppTokens.galat : AppTokens.sukses,
-                ),
+                style: TextStyle(color: warnaTulisan),
               ),
             ],
           ),

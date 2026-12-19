@@ -394,16 +394,16 @@ class _PilihJamScreenState extends State<PilihJamScreen> {
                           ),
                           decoration: BoxDecoration(
                             color: penuh
-                                ? Colors.grey.shade200
+                                ? const Color(0xFFFCE7F3)
                                 : dipilih
                                 ? AppColors.primary
-                                : Colors.white,
+                                : const Color(0xFFDCFCE7),
                             border: Border.all(
                               color: penuh
-                                  ? Colors.grey.shade300
+                                  ? const Color(0xFFF9A8D4)
                                   : dipilih
                                   ? AppColors.primary
-                                  : AppColors.primary,
+                                  : AppColors.success,
                             ),
                             borderRadius: BorderRadius.circular(10),
                           ),
@@ -414,7 +414,7 @@ class _PilihJamScreenState extends State<PilihJamScreen> {
                                 style: TextStyle(
                                   fontWeight: FontWeight.bold,
                                   color: penuh
-                                      ? Colors.grey
+                                      ? const Color(0xFF9D174D)
                                       : dipilih
                                       ? Colors.white
                                       : AppColors.primary,
@@ -430,7 +430,7 @@ class _PilihJamScreenState extends State<PilihJamScreen> {
                                 style: TextStyle(
                                   fontSize: 11,
                                   color: penuh
-                                      ? Colors.grey
+                                      ? const Color(0xFF9D174D)
                                       : dipilih
                                       ? Colors.white
                                       : AppColors.success,
@@ -477,7 +477,7 @@ class _PilihJamScreenState extends State<PilihJamScreen> {
                 SizedBox(height: 12),
                 Row(
                   children: [
-                    Icon(Icons.circle, color: AppColors.success, size: 12),
+                    Icon(Icons.circle, color: const Color(0xFFDCFCE7), size: 12),
                     SizedBox(width: 8),
                     Text('Hijau: Tersedia'),
                   ],
@@ -485,9 +485,9 @@ class _PilihJamScreenState extends State<PilihJamScreen> {
                 SizedBox(height: 8),
                 Row(
                   children: [
-                    Icon(Icons.circle, color: Colors.grey, size: 12),
+                    Icon(Icons.circle, color: const Color(0xFFF9A8D4), size: 12),
                     SizedBox(width: 8),
-                    Text('Abu-abu: Penuh'),
+                    Text('Merah muda: Penuh'),
                   ],
                 ),
                 SizedBox(height: 8),
